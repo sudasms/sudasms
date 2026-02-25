@@ -1,16 +1,39 @@
-## Hi there 👋
+# SudaSMS - 速达短信转发
 
-<!--
-**sudasms/sudasms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SudaSMS** 是一款创新的短信转发解决方案，旨在利用普通手机设备替代传统的猫池硬件，提供更加隐蔽、安全且高效的短信管理服务。
 
-Here are some ideas to get you started:
+## 🚀 项目介绍
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+随着移动网络环境的日益复杂，传统猫池设备的信号检测风险不断增加。**SudaSMS** 通过将普通手机转变为强大的短信转发节点，不仅有效规避了运营商的设备检测，还提供了与主流 PC 端管理程序的无缝对接能力。
+
+无论是批量验证码接收、短信营销还是业务测试，SudaSMS 都能为您提供稳定可靠的支持。
+
+## ✨ 核心功能
+
+### 1. 🛡️ 手机替代猫池，隐蔽防封
+使用真实手机设备代替猫池硬件，模拟真实用户行为，有效防止运营商信号检测和封号风险。
+
+### 2. 🔗 广泛兼容主流管理程序
+无缝对接市面上主流的 PC 端短信管理软件，包括但不限于：
+*   **新酷卡**
+*   **当当猫卡**
+*   **全网通**
+*   **酷网通**
+*   **叮叮摩卡**
+
+### 3. ⚡ 一键取号，高效便捷
+支持一键获取手机号码，操作流程简化，完美替代繁琐的猫池硬件操作，提升业务效率。
+
+### 4. 🔒 本地化部署，数据安全
+支持在局域网内进行本地化部署，所有数据均在您的掌控之中，无需担心云端泄露，确保数据安全可控。
+
+## 🛠️ 安装与部署
+
+如需获取详细的安装包及部署教程，请访问我们的官方频道或联系客服：
+
+*   📢 **官方频道**: [https://t.me/sudasms888](https://t.me/sudasms888)
+*   👨‍💻 **客服联系**: [https://t.me/kuaiyy](https://t.me/kuaiyy)
+
+## 🤝 贡献指南
+
+欢迎提交 Issues 和 Pull Requests 来改进本项目！
